@@ -29,13 +29,6 @@ Zuben allows users to ask legal questions in natural language and receive clear,
 
 User question → AI processing → legal source retrieval → answer generation → user-friendly legal explanation
 
-## Demo
-
-Video demo: [insert YouTube or Google Drive link]
-
-## Screenshots
-
-Add screenshots of the website and Telegram bot here.
 
 ## Security and Source Code Note
 

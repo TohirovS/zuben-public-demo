@@ -13,7 +13,7 @@ Zuben allows users to ask legal questions in natural language and receive clear,
 ## MVP
 
 - Website: https://zuben.uz
-- Telegram bot: t.me/zubenaibot
+- Telegram bot: https://t.me/zubenaibot
 - Stage: MVP
 - Category: AI / LegalTech with GovTech impact
 
